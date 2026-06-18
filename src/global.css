@@ -1,0 +1,32 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #0f1923;
+}
+
+/* Leaflet dark popup */
+.leaflet-popup-content-wrapper {
+  background: rgba(15, 25, 35, 0.92) !important;
+  color: #94a3b8 !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4) !important;
+}
+
+.leaflet-popup-tip {
+  background: rgba(15, 25, 35, 0.92) !important;
+}
+
+.leaflet-popup-close-button {
+  color: #64748b !important;
+}
